@@ -1,0 +1,3 @@
+Customer Review Insight & Rating Prediction
+ML Model RMSE: 0.8459766280198546
+DL Model RMSE: 0.8975081903514276
